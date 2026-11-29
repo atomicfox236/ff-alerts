@@ -58,5 +58,20 @@
       "Bank Holiday"
     ],
     "source": "Forex Factory"
+  },
+  "nfp-20261204@ff-alerts": {
+    "uid": "nfp-20261204@ff-alerts",
+    "category": "nfp",
+    "all_day": false,
+    "start_utc": "2026-12-04T13:30:00+00:00",
+    "label": "NFP",
+    "emoji": "💼",
+    "titles": [
+      "Non-Farm Employment Change"
+    ],
+    "lines": [
+      "Non-Farm Employment Change (forecast 92K, previous 165K)"
+    ],
+    "source": "Forex Factory"
   }
 }
