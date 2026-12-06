@@ -73,5 +73,43 @@
       "Non-Farm Employment Change (forecast 92K, previous 165K)"
     ],
     "source": "Forex Factory"
+  },
+  "fomc-decision-20261209@ff-alerts": {
+    "uid": "fomc-decision-20261209@ff-alerts",
+    "category": "fomc-decision",
+    "all_day": false,
+    "start_utc": "2026-12-09T19:00:00+00:00",
+    "label": "FOMC Rate Decision",
+    "emoji": "🏛",
+    "titles": [
+      "Federal Funds Rate",
+      "FOMC Statement"
+    ],
+    "lines": [
+      "Federal Funds Rate (forecast 4.25%, previous 4.00%)",
+      "FOMC Statement"
+    ],
+    "source": "Forex Factory"
+  },
+  "cpi-20261210@ff-alerts": {
+    "uid": "cpi-20261210@ff-alerts",
+    "category": "cpi",
+    "all_day": false,
+    "start_utc": "2026-12-10T13:30:00+00:00",
+    "label": "CPI",
+    "emoji": "📊",
+    "titles": [
+      "Core CPI m/m",
+      "Core CPI y/y",
+      "CPI m/m",
+      "CPI y/y"
+    ],
+    "lines": [
+      "Core CPI m/m (forecast 0.2%, previous 0.3%)",
+      "Core CPI y/y (forecast 2.9%, previous 2.6%)",
+      "CPI m/m (forecast -0.1%, previous 0.4%)",
+      "CPI y/y (forecast 3.7%, previous 3.7%)"
+    ],
+    "source": "Forex Factory"
   }
 }
