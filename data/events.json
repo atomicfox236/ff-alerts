@@ -1,17 +1,4 @@
 {
-  "holiday-20261111@ff-alerts": {
-    "uid": "holiday-20261111@ff-alerts",
-    "category": "holiday",
-    "all_day": true,
-    "date": "2026-11-11",
-    "titles": [
-      "Bank Holiday"
-    ],
-    "lines": [
-      "Bank Holiday"
-    ],
-    "source": "Forex Factory"
-  },
   "ppi-20261113@ff-alerts": {
     "uid": "ppi-20261113@ff-alerts",
     "category": "ppi",
