@@ -81,5 +81,22 @@
       "CPI y/y (forecast 3.7%, previous 3.7%)"
     ],
     "source": "Forex Factory"
+  },
+  "ppi-20261215@ff-alerts": {
+    "uid": "ppi-20261215@ff-alerts",
+    "category": "ppi",
+    "all_day": false,
+    "start_utc": "2026-12-15T13:30:00+00:00",
+    "label": "PPI",
+    "emoji": "🏭",
+    "titles": [
+      "Core PPI m/m",
+      "PPI m/m"
+    ],
+    "lines": [
+      "Core PPI m/m (forecast 0.2%, previous 0.3%)",
+      "PPI m/m (forecast -0.2%, previous 0.3%)"
+    ],
+    "source": "Forex Factory"
   }
 }
