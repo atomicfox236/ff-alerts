@@ -81,5 +81,18 @@
       "PPI m/m (forecast -0.1%, previous 0.3%)"
     ],
     "source": "Forex Factory"
+  },
+  "holiday-20261225@ff-alerts": {
+    "uid": "holiday-20261225@ff-alerts",
+    "category": "holiday",
+    "all_day": true,
+    "date": "2026-12-25",
+    "titles": [
+      "Bank Holiday"
+    ],
+    "lines": [
+      "Bank Holiday"
+    ],
+    "source": "Forex Factory"
   }
 }
