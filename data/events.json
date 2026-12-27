@@ -1,17 +1,4 @@
 {
-  "holiday-20261126@ff-alerts": {
-    "uid": "holiday-20261126@ff-alerts",
-    "category": "holiday",
-    "all_day": true,
-    "date": "2026-11-26",
-    "titles": [
-      "Bank Holiday"
-    ],
-    "lines": [
-      "Bank Holiday"
-    ],
-    "source": "Forex Factory"
-  },
   "nfp-20261204@ff-alerts": {
     "uid": "nfp-20261204@ff-alerts",
     "category": "nfp",
@@ -87,6 +74,19 @@
     "category": "holiday",
     "all_day": true,
     "date": "2026-12-25",
+    "titles": [
+      "Bank Holiday"
+    ],
+    "lines": [
+      "Bank Holiday"
+    ],
+    "source": "Forex Factory"
+  },
+  "holiday-20270101@ff-alerts": {
+    "uid": "holiday-20270101@ff-alerts",
+    "category": "holiday",
+    "all_day": true,
+    "date": "2027-01-01",
     "titles": [
       "Bank Holiday"
     ],
